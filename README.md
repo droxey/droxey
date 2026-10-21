@@ -21,7 +21,6 @@ I build technical systems in the real world, then teach other people how to buil
 
 - **projects**: check out [what I work on](https://github.com/stars/droxey/lists/projects)
 - **patent:** `US20140199046` — *[Conversations on Time-Shifted Content](https://bit.ly/timeshift-convo)*
-- **teaching:** designed over [15 college-level courses](https://github.com/stars/droxey/lists/courses); delivered thousands of individual classes, labs, & workshops; used code to reduce lesson plan creation time & student feedback turnaround by `80%` 
 
 ## `/stack`
 
