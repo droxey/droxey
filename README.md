@@ -20,7 +20,7 @@ I build technical systems in the real world, then teach other people how to buil
 ## `/proof`
 
 - **projects**: check out [what I work on](https://github.com/stars/droxey/lists/projects)
-- **patent:** `US20140199046` — *[Conversations on Time-Shifted Content](https://bit.ly/timeshift-convo)*
+- **patent:** `US20140199046` — *[Conversations on Time-Shifted Content](https://patents.google.com/patent/US9066064B2/en)*
 
 ## `/stack`
 
